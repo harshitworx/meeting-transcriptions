@@ -1,0 +1,15 @@
+[project]
+name = "meeting-transcriptions"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "msal>=1.32.3",
+    "openai>=1.97.0",
+    "pydantic>=2.11.7",
+    "pydantic-ai>=0.4.4",
+    "python-dotenv>=1.1.1",
+    "requests>=2.32.4",
+    "streamlit>=1.47.0",
+]
